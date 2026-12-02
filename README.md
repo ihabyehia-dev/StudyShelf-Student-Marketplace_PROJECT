@@ -4,6 +4,8 @@ A responsive **PHP and MySQL web application** for students to browse textbooks,
 
 This is a **catalog and inquiry system**, not a payment-processing store.
 
+[Watch the project walkthrough (MP4)](WhatsApp%20Video%202026-11-23%20at%2012.26.42%20AM.mp4)
+
 ## Features
 
 **For students**
@@ -38,7 +40,7 @@ No PHP frameworks are used, so the code is easy to follow.
 3. Put it inside `C:\xampp\htdocs\`, so you have `C:\xampp\htdocs\CMPS246_StudyShelf\index.php`.
 4. Start **Apache** and **MySQL** in XAMPP.
 5. Open `http://localhost/phpmyadmin/`, choose **Import**, and select `database/studyshelf.sql` from the project folder.
-6. If your MySQL login differs from the default XAMPP settings, update `config/database.php` or the documented environment variables.
+6. If your MySQL settings differ from XAMPP's defaults, set `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASS` for the PHP process, or edit `config/database.php`.
 7. Open `http://localhost/CMPS246_StudyShelf/` in your browser.
 
 **Note:** Re-importing `studyshelf.sql` deletes and recreates the demo tables. Only import it on a fresh setup or when you want to reset demo content.
